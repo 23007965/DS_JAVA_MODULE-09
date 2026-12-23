@@ -17,11 +17,11 @@ To write a Java program that verifies whether the parentheses (brackets) in an i
 10. End the program.
 
 ## Program:
-/*
+```
 Program to verify whether the parentheses (brackets) in an input string are balanced
 Developed by: P PARTHIBAN
 RegisterNumber: 212223230145
-*/
+```
 ```java
 import java.util.Scanner;
 
